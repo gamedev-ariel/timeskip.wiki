@@ -1,57 +1,67 @@
-Welcome to the timeskip wiki!
+**Welcome to the Timeskip Wiki!**  
+**Time Jump**  
+Face the challenges of the forest and enhance your concentration skills!  
 
-קפיצה בזמן
-התמודדו עם אתגרי היער ושפרו את כישורי הריכוז שלכם!
-מהות המשחק
-"Timeskip" הוא משחק המיועד לילדים בגילאי 10-12, במיוחד כאלו עם ADHD, שמטרתו לשפר כישורי ריכוז, שליטה באימפולסיביות ויכולת הבחנה בפרטים. המשחק משלב עלילה סוחפת, ואתגרי מיני-משחקים המסייעים בפיתוח מיומנויות מנטליות.
-המשחק מתאים למחשב רגיל, וכולל חוויית משתמש צבעונית ואינטראקטיבית עם משובים ברורים ומשימות מתקדמות.
-רכיבים רשמיים
-1. שחקנים
-מיועד לילדים בגילאי 10-12.
-מותאם בעיקר לילדים עם הפרעות קשב וריכוז (ADHD).
-מתאים לשחקן יחיד.
-האינטראקציה במשחק מבוססת על פתרון חידות ואיסוף רמזים במבנה ליניארי.
-2. יעדים
-למצוא חפצים ופריטים נסתרים ביער על מנת לבנות בחזרה את מכונת הזמן שנשברה.
-להתגבר על מכשולים באמצעות מיני-משחקים (זיכרון, איסוף פריטים, פתרון חידות).
-המטרה הסופית: לתקן את מכונת הזמן.
-3. תהליכים
-תחילת המשחק:
-פתיחה עם סיפור רקע.
-הדרכה אינטראקטיבית שמסבירה על הממשק והשלבים.
-תהליך הליבה:
-השחקן נע ביער ומוצא רמזים.
-פתרון מיני-משחקים בכל נקודת מעבר.
-סיום המשחק:
-איסוף החפצים כדי לתקן את מכונת הזמן.
-4. חוקים
-השחקן מוגבל בזמן במשימות.
-תנועה לא נכונה (כמו לחיצה על פריטים לא נכונים) מפחיתה חיים.
-משאבים (כמו חיים ונקודות) מתחדשים רק במעברים בין שלבים.
-5. משאבים
-לבבות: מד החיים של השחקן.
-רמזים: זמינים במקומות אסטרטגיים.
-6. עימותים
-בין השחקן למערכת: מכשולים טבעיים (נהרות, סלעים) ודמויות עם חידות.
-בין השחקן לעצמו: דילמות כמו בחירת פריטים נכונים בין אפשרויות דומות.
-7. גבולות
-עולם סגור ומבוך ליניארי.
-מפה מסבירה ומכוונת, עם אלמנטים חזותיים ברורים.
-8. תוצאות
-הצלחה במשחק: תיקון מכונת הזמן.
-הפסד במשחק: חזרה להתחלה או חוסר פתרון מיני-משחקים.
-דגש על שיפור כישורים ולא על ניצחון בלבד.
+### **Game Essence**  
+*"Timeskip"* is a game designed for children aged 10-12, particularly those with ADHD, aiming to improve concentration, impulse control, and attention to detail. The game combines an engaging storyline with mini-game challenges that develop mental skills.  
+It is compatible with standard computers, offering a colorful, interactive user experience with clear feedback and progressive tasks.  
 
-סקר שוק
-משחקים דומים:
-המשחק Forest Adventure Game מהחנות של (Google Play):
-תיאור: משחק חקר עם מכשולים טבעיים.
-הייחודיות שלנו: משולב אתגרים קוגניטיביים ייעודיים לילדים עם ADHD.
-המשחק Focus Quest מהחנות של (Apple App Store):
-תיאור: אפליקציה לשיפור ריכוז.
-הייחודיות שלנו: שילוב עלילה קסומה, מיני-משחקים מותאמים, וסביבה מהנה.
-המשחק Cognitive Trainer מהחנות של (Facebook Games):
-תיאור: סדרת אתגרים למבוגרים וילדים.
-הייחודיות שלנו: מותאם במיוחד לילדים בגילאי 10-12 עם מבנה של משחק הרפתקה.
-ייחודיות הרכיבים שלנו: דגש על עלילה סוחפת ומשחקיות אינטראקטיבית שמעודדת חוויית למידה מהנה.
+### **Official Components**  
+1. **Players**  
+   - Target audience: Children aged 10-12.  
+   - Specifically tailored for kids with ADHD.  
+   - Single-player mode.  
+   - Interaction is based on solving puzzles and collecting clues in a linear structure.  
 
+2. **Objectives**  
+   - Find hidden objects and items in the forest to rebuild the broken time machine.  
+   - Overcome obstacles through mini-games (memory, item collection, puzzle-solving).  
+   - Final goal: Fix the time machine.  
+
+3. **Processes**  
+   - **Game Start**:  
+     - Introduction with a background story.  
+     - Interactive tutorial explaining the interface and stages.  
+   - **Core Gameplay**:  
+     - Players explore the forest to find clues.  
+     - Solve mini-games at each transition point.  
+   - **Game End**:  
+     - Collect items to repair the time machine.  
+
+4. **Rules**  
+   - Players are time-limited during tasks.  
+   - Incorrect actions (e.g., clicking on wrong items) reduce lives.  
+   - Resources (e.g., lives and points) are replenished only between stages.  
+
+5. **Resources**  
+   - **Hearts**: Represent the player’s health.  
+   - **Hints**: Available at strategic locations.  
+
+6. **Conflicts**  
+   - **Player vs. System**: Natural obstacles (rivers, rocks) and characters presenting puzzles.  
+   - **Player vs. Self**: Dilemmas, such as choosing the correct items from similar options.  
+
+7. **Boundaries**  
+   - Closed, linear maze-like world.  
+   - A clear, visual map guides players.  
+
+8. **Outcomes**  
+   - **Success**: Repair the time machine.  
+   - **Failure**: Restart or inability to solve mini-games.  
+   - Emphasis on skill improvement over winning.  
+
+### **Market Analysis**  
+**Similar Games:**  
+- **Forest Adventure Game** (Google Play):  
+  - **Description**: Exploration game with natural obstacles.  
+  - **Our Unique Edge**: Cognitive challenges tailored for children with ADHD.  
+- **Focus Quest** (Apple App Store):  
+  - **Description**: App for improving concentration.  
+  - **Our Unique Edge**: Combines a magical storyline, customized mini-games, and an enjoyable environment.  
+- **Cognitive Trainer** (Facebook Games):  
+  - **Description**: Challenge series for kids and adults.  
+  - **Our Unique Edge**: Specially adapted for children aged 10-12 with an adventure game structure.  
+
+**Our Unique Features:**  
+- Emphasis on an immersive storyline.  
+- Interactive gameplay that encourages fun learning experiences.  
