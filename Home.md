@@ -1,5 +1,5 @@
 **Welcome to the Timeskip Wiki!**  
-**Time Jump**  
+**Timeskip **  
 Face the challenges of the forest and enhance your concentration skills!  
 
 ### **Game Essence**  
